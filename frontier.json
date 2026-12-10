@@ -1,0 +1,12 @@
+{
+  "slug": "dallas-audit",
+  "nodeId": "dallas-audit",
+  "title": "Dallas spending audit",
+  "shortLabel": "Dallas audit",
+  "question": "Where does Dallas's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-dallas-audit",
+  "benchmarkToolsSha": null
+}
